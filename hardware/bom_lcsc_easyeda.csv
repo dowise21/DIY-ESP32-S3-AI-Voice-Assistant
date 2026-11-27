@@ -1,0 +1,19 @@
+Designator,Quantity,Component Name,Specification / Value,EasyEDA Footprint / Package,LCSC Part Number (Ref),Mounting Type,Placement & Notes
+J1;J3,2,Female Header 1x22P 2.54mm,Pitch 2.54mm Single Row 22-Pin Female Socket,HDR-F-2.54_1x22,C2885912,THT (Top),Cắm bo ESP32-S3 N16R8 (khoảng cách tâm 2 hàng đúng 25.40mm / 1000mil; KHÔNG hàn chết MCU)
+U_AMP_HDR,1,Female Header 1x7P 2.54mm,Pitch 2.54mm Single Row 7-Pin Female Socket,HDR-F-2.54_1x7,C492401,THT (Top),Cắm module khuếch đại I2S Class-D MAX98357A
+C_BULK1,1,Electrolytic Capacitor 1000uF 6.3V,1000uF 6.3V (hoặc 10V) Radial 8x12.5mm Pitch 3.5mm,CAP-TH_BD8.0-P3.50-D0.6,C134729,THT (Top),Đặt sát chân VIN-GND của MAX98357A chống sụt áp; có thể bẻ nằm ngang hạ độ cao
+C_DEC1;C_DEC2,2,Ceramic Capacitor 100nF 50V,0.1uF (104) X7R,C0805 (hoặc CAP-TH_L4.0-P2.54),C49678,SMD 0805 / THT,Lọc nhiễu cao tần sát đường nguồn 3.3V (OLED/Mic) và 5V (ESP32)
+SW_PWR,1,Slide Switch SS-12D06G5,SPDT Right-Angle Handle 5mm Pitch 2.54mm,SW-TH_SS-12D06G5,C128955,THT (Top Edge),Đặt sát mép dưới/hông PCB để cần gạt thò ra ngoài vỏ Mica; đóng/cắt đường 5V_OUT từ mạch sạc
+CN_BAT,1,JST-PH 2P Connector (B2B-PH-K-S),Pitch 2.0mm 2-Pin Vertical/Right-Angle,CONN-TH_B2B-PH-K-S,C131337,THT (Bottom/Top),Cắm dây Pin 18650 2000mAh 3.7V 3C (chú ý kiểm tra đúng cực Đỏ B+ / Đen B- của pin trước khi cắm!)
+CN_SPK,1,Molex Picoblade / MX1.25 2P Socket,Pitch 1.25mm 2-Pin Vertical/SMD (hoặc PH2.0 2P dự phòng),CONN-SMD_MX1.25-2P (kèm Pad 2.0mm),C393944,SMD / THT (Top),Cắm dây loa khoang 2828 4Ohm 3W bắt trên tấm Mica lưng
+CN_OLED,1,JST-PH 4P Connector (B4B-PH-K-S),Pitch 2.0mm 4-Pin Vertical,CONN-TH_B4B-PH-K-S,C131339,THT (Top),Nối màn hình OLED 0.96" SSD1306 (GND - 3V3 - SCL - SDA)
+CN_TOUCH,1,JST-PH 3P Connector (B3B-PH-K-S),Pitch 2.0mm 3-Pin Vertical,CONN-TH_B3B-PH-K-S,C131338,THT (Top),Nối cảm biến chạm TTP223B Mini (GND - 3V3 - SIG)
+CN_MIC,1,JST-PH 6P Connector (B6B-PH-K-S),Pitch 2.0mm 6-Pin Vertical,CONN-TH_B6B-PH-K-S,C157933,THT (Top),Nối thẳng 6 dây tới Micro INMP441 gắn mặt trước (VDD - GND - SD - WS - SCK - L/R nối sẵn GND trên PCB)
+MOD_CHG,1,Type-C 5V 2A Lithium Charge+Boost Module,4-Pad Through-Hole / Castellated (BAT+; BAT-; OUT+; OUT-),CUSTOM_4PAD_2.54MM,External Module,THT Header Pin (Top Belly),Hàn sát mặt PCB lọt lòng dưới bụng ESP32-S3 (dán băng keo Kapton cách điện mặt trên module sạc)
+MCU1,1,ESP32-S3-DevKitC-1 N16R8 (44-Pin),16MB Flash + 8MB Octal PSRAM + 2x USB Type-C,Plugged into J1 & J3,External Module,Socketed,Cắm lên J1 & J3; đầu anten hướng sang vùng Keep-out bên trái
+MOD_AMP,1,MAX98357A I2S Class-D Breakout,3W Mono I2S Amplifier,Plugged into U_AMP_HDR,External Module,Socketed,Cắm lên Header cái 1x7P
+MOD_MIC,1,INMP441 Omnidirectional MEMS Mic,I2S 24-bit Low-Power Mic,Off-board (Front Acrylic),External Module,Wired via CN_MIC,Đặt ở mặt trước vỏ Mica tách xa loa lưng + bọc mút tiêu âm chống vọng
+MOD_OLED,1,OLED 0.96" I2C SSD1306 (128x64),3.3V I2C Address 0x3C (White/Cyan),Off-board (Front Acrylic),External Module,Wired via CN_OLED,Bắt trụ/keo mặt trước vỏ Mica
+MOD_TOUCH,1,TTP223B Mini Capacitive Touch,2.0-5.5V Digital Touch Sensor,Off-board (Top Acrylic),External Module,Wired via CN_TOUCH,Dán áp sát mặt trong tấm Mica nóc để chạm xuyên qua Mica
+SPK1,1,Cavity Speaker 2828 4Ohm 3W,28x28x9.9mm with MX1.25-2P Plug,Off-board (Rear Acrylic),External Module,M2 Screws + CN_SPK,Bắt 2 vít chéo lên tấm Mica lưng (KHÔNG gắn trực tiếp lên PCB)
+BAT1,1,18650 Li-ion 2000mAh 3.7V 3C,18.5x66mm Protected Cell + PH2.0-2P,Off-board (Bottom PCB),External Module,2x Nylon Zip-Ties,Ôm mặt Bottom PCB qua 4 khe rãnh 2x6mm bằng dây rút nhựa
